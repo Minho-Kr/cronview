@@ -89,4 +89,4 @@ Persistent=false
 
 ## ライセンス
 
-Proprietary. All rights reserved. LICENSE を参照してください。
+[Apache License 2.0](LICENSE-APACHE) または [MIT License](LICENSE-MIT) のいずれかを選んで利用できます。

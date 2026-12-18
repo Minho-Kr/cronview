@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Minho"]
 description = "Understand any cron expression and see when it really runs: explain (EN/KO), next runs with time zones and DST, crontab lint, calendar and systemd conversion"
-license = "LicenseRef-Proprietary"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/Minho-Kr/cronview"
 publish = false
 

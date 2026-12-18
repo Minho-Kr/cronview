@@ -89,4 +89,4 @@ Persistent=false
 
 ## 라이선스
 
-Proprietary. All rights reserved. LICENSE를 참고하세요.
+[Apache License 2.0](LICENSE-APACHE)과 [MIT 라이선스](LICENSE-MIT) 중 원하는 쪽을 골라 쓸 수 있어요.
