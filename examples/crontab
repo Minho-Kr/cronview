@@ -1,0 +1,19 @@
+# sample user crontab for cronview lint
+MAILTO=ops@example.com
+CRON_TZ=America/New_York
+SHELL=/bin/bash
+
+0 0 15 * FRI   /usr/local/bin/report.sh
+0 0 30 2 *     /usr/local/bin/never.sh
+0 0 31 * *     /usr/local/bin/month-end.sh
+30 2 * * *     /usr/local/bin/backup.sh
+30 1 * * *     /usr/local/bin/rotate-logs.sh
+0 3 * * *      tar czf /backup/home-$(date +%F).tgz /home
+0 4 * * *      /opt/a.sh
+0 4 * * *      /opt/b.sh
+0 4 * * 1-5    /opt/c.sh
+0 0 29 2 *     /opt/leap.sh
+*/5 * * * *    /opt/healthcheck.sh
+61 * * * *     /opt/typo.sh
+@reboot        /opt/start-agent.sh
+0 5 * * *      root /opt/looks-system.sh

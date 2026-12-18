@@ -1,0 +1,22 @@
+[package]
+name = "cronview"
+version = "0.1.0"
+edition = "2021"
+authors = ["Minho"]
+description = "Understand any cron expression and see when it really runs: explain (EN/KO), next runs with time zones and DST, crontab lint, calendar and systemd conversion"
+license = "LicenseRef-Proprietary"
+repository = "https://github.com/Minho-Kr/cronview"
+publish = false
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+chrono-tz = "0.10"
+clap = { version = "4", features = ["derive"] }
+iana-time-zone = "0.1"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[profile.release]
+lto = true
